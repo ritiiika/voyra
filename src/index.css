@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --color-forest: #1B3B2B;
+  --color-forest-dark: #12281D;
+  --color-forest-light: #2A523E;
+  --color-ivory: #FBF9F5;
+  --color-beige: #F3EFE6;
+  --color-beige-dark: #E6DFD1;
+  --color-champagne: #C5A059;
+  --color-champagne-light: #E8D9B5;
+  --color-charcoal: #1F2421;
+  --color-muted: #5C635E;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-charcoal);
+    background-color: var(--color-ivory);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+.voyra-card {
+  background-color: #FFFFFF;
+  border: 1px solid #EAE4D7;
+  border-radius: 1rem;
+  box-shadow: 0 4px 24px -6px rgba(27, 59, 43, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.voyra-card:hover {
+  box-shadow: 0 12px 32px -8px rgba(27, 59, 43, 0.11);
+  border-color: #D7CEBC;
+}
